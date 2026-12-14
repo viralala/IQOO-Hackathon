@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 8" width="1200" height="8" preserveAspectRatio="none" aria-hidden="true">
+  <style>
+    @keyframes slide { from { transform: translateX(-1200px); } to { transform: translateX(1200px); } }
+    .g { animation: slide 4s linear infinite; }
+  </style>
+  <defs>
+    <linearGradient id="d" x1="0" x2="1">
+      <stop offset="0" stop-color="#1E4BD7" stop-opacity="0"/>
+      <stop offset=".3" stop-color="#1E4BD7"/>
+      <stop offset=".5" stop-color="#FFE927"/>
+      <stop offset=".7" stop-color="#D71E1E"/>
+      <stop offset="1" stop-color="#D71E1E" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect y="3" width="1200" height="2" fill="#2e2e2e"/>
+  <rect class="g" y="2" width="1200" height="4" rx="2" fill="url(#d)"/>
+</svg>
