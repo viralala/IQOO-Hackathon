@@ -13,6 +13,7 @@
 <br/><br/>
 
 <a href="https://patient-tap-iqoo-prototype.vercel.app"><img src="https://img.shields.io/badge/▶%20LIVE%20PROTOTYPE-open%20the%20site-FFE927?style=for-the-badge&labelColor=191919" alt="Live prototype"/></a>
+<a href="https://youtu.be/LXj4BS2ulY8"><img src="https://img.shields.io/badge/▶%20DEMO%20VIDEO-watch%20on%20YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=191919" alt="Watch the demo video"/></a>
 <a href="https://patient-tap-iqoo-prototype.vercel.app/app?role=responder"><img src="https://img.shields.io/badge/TRY-responder%20mode-1E4BD7?style=for-the-badge&labelColor=191919" alt="Try responder mode"/></a>
 <a href="https://patient-tap-iqoo-prototype.vercel.app/roadmap"><img src="https://img.shields.io/badge/READ-roadmap-D71E1E?style=for-the-badge&labelColor=191919" alt="Roadmap"/></a>
 
@@ -46,6 +47,18 @@ phone** and the critical facts open in under a second, fully offline. DNR and al
 > [!IMPORTANT]
 > This is a **hackathon prototype**. Every person, record, medicine and code in it is synthetic.
 > There is no database and nothing is stored. It is not a medical device. In an emergency, call 112.
+
+<img src="docs/divider.svg" width="100%" alt=""/>
+
+## 🎬 Demo video
+
+<div align="center">
+  <a href="https://youtu.be/LXj4BS2ulY8">
+    <img src="https://img.youtube.com/vi/LXj4BS2ulY8/hqdefault.jpg" width="640" alt="Patient-Tap demo video on YouTube"/>
+  </a>
+  <br/>
+  <sub>Click the thumbnail to watch on YouTube.</sub>
+</div>
 
 <img src="docs/divider.svg" width="100%" alt=""/>
 
