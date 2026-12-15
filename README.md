@@ -1,13 +1,13 @@
 <div align="center">
 
 <a href="https://patient-tap-iqoo-prototype.vercel.app">
-  <img src="docs/banner.svg" alt="Patient-Tap: medical ID on your wrist, read in one tap by an iQOO phone" width="100%"/>
+  <img src="docs/banner.svg" alt="Patient-Tap: medical ID on your wrist, read in one tap by any smartphone" width="100%"/>
 </a>
 
 <br/>
 
 <a href="https://patient-tap-iqoo-prototype.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=FFE927&center=true&vCenter=true&width=720&lines=Tap+a+wristband.+Read+a+life-saving+record.;No+signal.+No+login.+No+battery+on+the+band.;AES-256-GCM+sealed+on+an+NTAG215+chip.;Built+mobile-first+for+the+iQOO+16." alt="Tap a wristband. Read a life-saving record."/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=FFE927&center=true&vCenter=true&width=720&lines=Tap+a+wristband.+Read+a+life-saving+record.;No+signal.+No+login.+No+battery+on+the+band.;AES-256-GCM+sealed+on+an+NTAG215+chip.;Works+on+any+smartphone." alt="Tap a wristband. Read a life-saving record."/>
 </a>
 
 <br/><br/>
@@ -37,11 +37,11 @@ Someone collapses on a railway platform. They can't speak. The paramedic doesn't
 **allergic to penicillin**, take **blood thinners**, or have a **DNR wish**. Their phone is locked
 and there's no signal underground.
 
-**Patient-Tap** puts that record on an NFC wristband, encrypted. A responder taps it with an **iQOO
-phone** and the critical facts open in under a second, fully offline. DNR and allergies come first.
+**Patient-Tap** puts that record on an NFC wristband, encrypted. A responder taps it with **any
+smartphone** and the critical facts open in under a second, fully offline. DNR and allergies come first.
 
 <div align="center">
-  <img src="docs/tap-flow.svg" alt="Animated: wristband, iQOO phone tap over NFC, decrypted record with DNR and allergies first" width="100%"/>
+  <img src="docs/tap-flow.svg" alt="Animated: wristband, phone tap over NFC, decrypted record with DNR and allergies first" width="100%"/>
 </div>
 
 > [!IMPORTANT]
@@ -86,7 +86,7 @@ phone** and the critical facts open in under a second, fully offline. DNR and al
 <summary><b>🖥️ The website (click to expand)</b></summary>
 <br/>
 
-**Home:** the idea, how it works, why the iQOO phone is central, proposed plans.
+**Home:** the idea, how it works, why the phone is central, proposed plans.
 
 <a href="https://patient-tap-iqoo-prototype.vercel.app"><img src="docs/screens/home.png" alt="Home page"/></a>
 
@@ -94,7 +94,7 @@ phone** and the critical facts open in under a second, fully offline. DNR and al
 
 <a href="https://patient-tap-iqoo-prototype.vercel.app/verify"><img src="docs/screens/verify.png" alt="MedVerify page"/></a>
 
-**Roadmap:** features today, the iQOO 16 finale plan, future scope, and what is real vs simulated.
+**Roadmap:** features today, the finale plan, future scope, and what is real vs simulated.
 
 <a href="https://patient-tap-iqoo-prototype.vercel.app/roadmap"><img src="docs/screens/roadmap.png" alt="Roadmap page"/></a>
 
@@ -131,16 +131,18 @@ All GTINs use the GS1 restricted `04x` prefix, so they can never match a real me
 
 <img src="docs/divider.svg" width="100%" alt=""/>
 
-## ⚡ Why the iQOO phone sits at the centre
+## ⚡ Why the phone sits at the centre
+
+Patient-Tap works on any smartphone with NFC, and we plan a QR fallback for phones without it. We are building and testing on iQOO phones for the iQOO Builders Cup.
 
 | | |
 | :-- | :-- |
 | 📡 **NFC is the reader** | The phone powers the passive chip in the band and reads it in under a second. No battery on the band, no pairing, no signal. |
-| 🧠 **On-device AI** | Prescription OCR runs on the phone today. In the finale, a small quantised model on the **iQOO 16** writes a 10-second responder brief, offline. |
-| 📷 **Camera as a lab** | The iQOO camera reads medicine QR codes for MedVerify and fills the profile from a photo of a prescription. |
+| 🧠 **On-device AI** | Prescription OCR runs on the phone today. In the finale, a small quantised model on the phone writes a 10-second responder brief, offline. |
+| 📷 **Camera as a lab** | The phone camera reads medicine QR codes for MedVerify and fills the profile from a photo of a prescription. |
 | 📳 **Built for speed** | A strong haptic pulse confirms every scan, and DNR and allergies render first. Fast enough for an emergency. |
 
-### 🏁 The finale plan: code it there, run it on the iQOO 16
+### 🏁 The finale plan: code it there, run it on an iQOO phone
 
 ```mermaid
 flowchart LR
@@ -210,20 +212,20 @@ flowchart LR
 
 ## 🔭 Future scope
 
-| When | Feature | How it uses the iQOO phone |
+| When | Feature | How it uses the phone |
 | :--: | --- | --- |
-| 🟡 Finale | **AI responder brief, offline** | Runs locally on the iQOO 16 with no signal |
+| 🟡 Finale | **AI responder brief, offline** | Runs locally on the phone with no signal |
 | 🟡 Finale | **Voice-first treatment log** | Offline speech recognition, confirmed with a haptic tick |
 | 🟡 Finale | **Record in your language** | On-device translation: Hindi, Marathi, Tamil, Bengali… |
-| ⚪ 3 months | **Handwritten prescription reader** | iQOO camera with an on-device vision model |
+| ⚪ 3 months | **Handwritten prescription reader** | Phone camera with an on-device vision model |
 | ⚪ 3 months | **MedVerify that looks at the pack** | Spots fake print, fonts and holograms with the camera |
 | ⚪ 3 months | **Crash and fall detection** | Motion sensors trigger an SOS with the record |
-| ⚪ 3 months | **The phone as the band** | Host card emulation: a locked iQOO phone answers the tap |
-| ⚫ 6–12 months | **ABHA and ABDM link** | Consent approved on the iQOO phone with biometrics |
-| ⚫ 6–12 months | **Offline SOS relay** | Bluetooth mesh between nearby iQOO phones |
+| ⚪ 3 months | **The phone as the band** | Host card emulation: a locked phone answers the tap |
+| ⚫ 6–12 months | **ABHA and ABDM link** | Consent approved on the phone with biometrics |
+| ⚫ 6–12 months | **Offline SOS relay** | Bluetooth mesh between nearby phones |
 | ⚫ 6–12 months | **ER pre-arrival dashboard** | Responder's phone is the uplink from the ambulance |
-| ⚫ 6–12 months | **Smart wearables and vitals** | iQOO phone stays the hub for read and write |
-| ⚫ 6–12 months | **Pharma track-and-trace** | Any iQOO phone becomes a free fake-medicine scanner |
+| ⚫ 6–12 months | **Smart wearables and vitals** | The phone stays the hub for read and write |
+| ⚫ 6–12 months | **Pharma track-and-trace** | Any smartphone becomes a free fake-medicine scanner |
 
 <details>
 <summary><b>🔍 What is real vs simulated in this prototype</b></summary>
@@ -239,7 +241,7 @@ flowchart LR
 | Prescription OCR | Not in the web prototype | Real (on-device ML Kit) |
 | Emergency SMS alerts | Simulated toast | Supabase Edge Function, switched off |
 | Payments | Disabled | Razorpay, switched off |
-| On-device AI brief | Planned | Finale build on the iQOO 16 |
+| On-device AI brief | Planned | Finale build on an iQOO phone |
 
 </details>
 
@@ -249,7 +251,7 @@ flowchart LR
 
 ```mermaid
 flowchart TB
-    subgraph Phone["📱 iQOO phone (offline)"]
+    subgraph Phone["📱 Any smartphone (offline)"]
         P["Patient app<br/>profile + encrypt"] -- "NFC write" --> T[("🏷️ NTAG215 band<br/>AES-256-GCM blob")]
         T -- "NFC tap" --> R["Responder app<br/>decrypt + verify"]
         R -- "log entry" --> T
